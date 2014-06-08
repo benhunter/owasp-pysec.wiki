@@ -95,7 +95,7 @@ At the very least if is not possible to enforce controls within the interpreter,
 Secure Implementation
 -----------
 
-*** !! WORK IN PROGRESS !! ***
+##### WORK IN PROGRESS
 
 
 References
