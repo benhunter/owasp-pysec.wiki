@@ -1,5 +1,4 @@
-
-Classification:
+Classification
 --------------------------
 
 * **Affected Components** : subprocess
