@@ -62,6 +62,12 @@ Description
 
 Reading the source code seems that the ```ctypes``` modules truncates strings containing ```NUL``` characters when assigning to structure fields of type ```c_char*1024```.
 
+What is the difference between NUL and NULL?
+
+* 'NULL' is the null pointer
+
+* 'NUL' is the ASCII character represented by '\0'
+
 When a string containing NUL is assigned to a char array is tranformed from ```'x\000y\000'``` to ```x```.
 
 ```'x\000y\000'``` ==> ctypes char array ==> ```'x'```
