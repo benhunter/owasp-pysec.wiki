@@ -66,7 +66,7 @@ What is the difference between NUL and NULL?
 
 * 'NULL' is the null pointer
 
-* 'NUL' is the ASCII character represented by '\0'
+* 'NUL' is the ASCII character represented by ```'\0'```
 
 When a string containing NUL is assigned to a char array is tranformed from ```'x\000y\000'``` to ```x```.
 
