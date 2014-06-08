@@ -3,6 +3,8 @@ Classification
 
 * **Affected Components** : subprocess
 
+* **Operating System** : Linux
+
 * **Python Versions** : 2.6.x, 2.7.x
 
 * **Reproducible** : Yes
