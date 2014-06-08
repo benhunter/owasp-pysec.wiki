@@ -5,7 +5,7 @@ Classification
 
 * **Python Versions** : 2.6.x, 2.7.x, 3.1.x, 3.2.x
 
-* **Is it reproducible** : Yes
+* **Reproducible** : Yes
 
 
 Source code 
