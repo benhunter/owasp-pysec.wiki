@@ -1,4 +1,3 @@
-
 Python Releases 
 =====================
 
@@ -102,9 +101,9 @@ Ordered by Version Number
 |[Python 2.7.2]|June  11, 2011|[Download][d272]|[Browse][a272]|
 |[Python 2.7.3]|April  9, 2012|[Download][d273]|[Browse][a273]|
 |[Python 2.7.4]|April  6, 2013|[Download][d274]|[Browse][a274]|
-|[Python 2.7.5]|May   12, 2013|[Download][d274]|[Browse][a275]|
-|[Python 2.7.6]|Nov.  10, 2013|[Download][d274]|[Browse][a276]|
-|[Python 2.7.7]|June   1, 2014|[Download][d274]|[Browse][a277]|
+|[Python 2.7.5]|May   12, 2013|[Download][d275]|[Browse][a275]|
+|[Python 2.7.6]|Nov.  10, 2013|[Download][d276]|[Browse][a276]|
+|[Python 2.7.7]|June   1, 2014|[Download][d277]|[Browse][a277]|
 
 
 ### Python version 3.0
