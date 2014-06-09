@@ -151,11 +151,11 @@ Ordered by Year of Release
 |[Python 2.7.4]|April  6, 2013|[Download][d274]|[Browse][a274]|
 |[Python 3.3.1]|April  6, 2013|[Download][d331]|[Browse][a331]|
 |[Python 3.2.4]|April  6, 2013|[Download][d324]|[Browse][a324]|
-|[Python 2.7.5]|May   12, 2013|[Download][d274]|[Browse][a275]|
+|[Python 2.7.5]|May   12, 2013|[Download][d275]|[Browse][a275]|
 |[Python 3.2.5]|May   15, 2013|[Download][d325]|[Browse][a325]|
 |[Python 3.3.2]|May   15, 2013|[Download][d332]|[Browse][a332]|
 |[Python 2.6.9]|Oct.  29, 2013|[Download][d269]|[Browse][a269]|
-|[Python 2.7.6]|Nov.  10, 2013|[Download][d274]|[Browse][a276]|
+|[Python 2.7.6]|Nov.  10, 2013|[Download][d276]|[Browse][a276]|
 |[Python 3.3.3]|Nov.  17, 2013|[Download][d333]|[Browse][a333]|
 
 
@@ -168,7 +168,7 @@ Ordered by Year of Release
 |[Python 3.3.5]|March  9, 2014|[Download][d335]|[Browse][a335]|
 |[Python 3.4.0]|March 17, 2014|[Download][d340]|[Browse][a340]|
 |[Python 3.4.1]|May   19, 2014|[Download][d341]|  No Archive  |
-|[Python 2.7.7]|June   1, 2014|[Download][d274]|[Browse][a277]|
+|[Python 2.7.7]|June   1, 2014|[Download][d277]|[Browse][a277]|
 
 
 
