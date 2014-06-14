@@ -147,7 +147,7 @@ References
 [02]:http://pubs.opengroup.org/onlinepubs/9699919799/utilities/V3_chap02.html#tag_18_03
 
 
-[Shell Command Language rationale][07]
+[POSIX 2008 - Shell Command Language rationale][07]
 [07]:http://pubs.opengroup.org/onlinepubs/9699919799/xrat/V4_xcu_chap02.html
 
 
