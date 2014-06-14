@@ -69,7 +69,7 @@ In both cases the code is a bad example of broken code and should generate "Synt
 
 ##### TEST 1
 
-Should return ```SyntaxError``` as yield is outside a function
+Should return ```SyntaxError``` as yield is outside a function.
 
 *** Expected: *** ```SyntaxError: 'yield' outside function```
 
@@ -82,7 +82,7 @@ Should return ```SyntaxError``` as yield is outside a function
 
 ##### TEST 2
 
-Should return ```SyntaxError``` as yield is outside a function
+Should return ```SyntaxError``` as yield is outside a function.
 
 *** Expected: *** ```SyntaxError: 'yield' outside function```
 
