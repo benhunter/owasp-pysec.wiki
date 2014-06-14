@@ -56,19 +56,19 @@ Overflow message:
 
 |Python ```ctypes``` call| 32bit |  32bit + 1 | 64bit | 64bit + 1
 |:--------------------:|:-----:|:----------:|:-----:|:--------:|
-|```.c_byte * int(x)```| PASS | Overflow | PASS | Overflow |
-|```.c_char * int(x)```| PASS | Overflow | PASS | Overflow |
-|```.c_char_p * int(x)```| PASS | Overflow | PASS | Overflow|
-|```.c_double * int(x)```| PASS | Overflow | PASS | Overflow|
-|```.c_longdouble * int(x)```| PASS | Overflow | PASS | Overflow|
-|```.c_float * int(x)```| PASS | Overflow | PASS | Overflow|
-|```.c_int * int(x)```| PASS | Overflow | PASS | Overflow|
-|```.c_long * int(x)```| PASS | Overflow | PASS | Overflow|
-|```.c_longdouble * int(x)```| PASS | Overflow | PASS | Overflow|
-|```.c_longlong * int(x)```| PASS | Overflow | PASS | Overflow|
-|```.c_short * int(x)```| PASS | Overflow | PASS | Overflow|
-|```.c_wchar_p * int(x)```| PASS | Overflow | PASS | Overflow| 
-|```.c_void_p * int(x)```| PASS | Overflow | PASS | Overflow| 
+|```.c_byte * int(x)```| PASS | ***Overflow*** | PASS | ***Overflow*** |
+|```.c_char * int(x)```| PASS | ***Overflow*** | PASS | ***Overflow*** |
+|```.c_char_p * int(x)```| PASS | ***Overflow*** | PASS | ***Overflow***|
+|```.c_double * int(x)```| PASS | ***Overflow*** | PASS | ***Overflow***|
+|```.c_longdouble * int(x)```| PASS | ***Overflow*** | PASS | ***Overflow***|
+|```.c_float * int(x)```| PASS | ***Overflow*** | PASS | ***Overflow***|
+|```.c_int * int(x)```| PASS | ***Overflow*** | PASS | ***Overflow***|
+|```.c_long * int(x)```| PASS | ***Overflow*** | PASS | ***Overflow***|
+|```.c_longdouble * int(x)```| PASS | ***Overflow*** | PASS | ***Overflow***|
+|```.c_longlong * int(x)```| PASS | ***Overflow*** | PASS | ***Overflow***|
+|```.c_short * int(x)```| PASS | ***Overflow*** | PASS | ***Overflow***|
+|```.c_wchar_p * int(x)```| PASS | ***Overflow*** | PASS | ***Overflow***| 
+|```.c_void_p * int(x)```| PASS | ***Overflow*** | PASS | ***Overflow***| 
 
 Example of overflow message in a 32bit system:
 
