@@ -12,4 +12,4 @@ This project source code is licensed under the Apache 2.0 license, which has no 
 
 ## Index
 
-* [Python Issues](https://github.com/ebranca/owasp-pysec/wiki/Python-Issues)
+* [Security Concerns](Security Concerns)
