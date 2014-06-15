@@ -8,7 +8,7 @@
 
 ### Python security concerns
 
-- [Security Concerns](https://github.com/ebranca/owasp-pysec/wiki/Security%20Concerns)
+- [Security Concerns in python modules](https://github.com/ebranca/owasp-pysec/wiki/Security%20Concerns)
 
 
 ## OWASP Python Security Project 
