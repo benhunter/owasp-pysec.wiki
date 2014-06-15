@@ -139,10 +139,10 @@ References
 [04]:http://bugs.python.org/issue8013
 
 
-[Python bug 10814][04]
-[04]:http://bugs.python.org/issue10814
+[Python bug 10814][05]
+[05]:http://bugs.python.org/issue10814
 
 
-[Python bug 16137][05]
-[05]:http://bugs.python.org/issue16137
+[Python bug 16137][06]
+[06]:http://bugs.python.org/issue16137
 
