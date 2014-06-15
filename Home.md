@@ -20,6 +20,7 @@ This project source code is licensed under the Apache 2.0 license, which has no 
 - [Python Releases by Year](https://github.com/ebranca/owasp-pysec/wiki/Python-Releases-by-Year)
 
 ### Python security concerns
+
 - [Security Concerns](https://github.com/ebranca/owasp-pysec/wiki/Security%20Concerns)
 
 
