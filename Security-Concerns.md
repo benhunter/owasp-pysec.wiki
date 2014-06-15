@@ -1,6 +1,7 @@
 * [Bytes type in python 2 and python 3 ](Bytes type in python 2 and python 3)
 * [Compare decimal and float ](Compare decimal and float)
 * [Compare float with string ](Compare float with string)
+* [Function mmap resises without checking for valid fd](Function mmap resises without checking for valid fd)
 * [Module shlex removing newline after comment ](Module shlex removing newline after comment)
 * [Numeric literal and whitespaces ](Numeric literal and whitespaces)
 * [Overflow and Value errors in time module](Overflow and Value errors in time module)
