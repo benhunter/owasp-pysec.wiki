@@ -11,13 +11,16 @@ The project is designed to explore how web applications can be developed in pyth
 This project source code is licensed under the Apache 2.0 license, which has no restriction except for attribution, and allows proprietary modifications and proprietary forks of this project. The project documentation is licensed under the Creative Commons license. You can use or modify PySec however you want, even include it in commercial products.
 
 
-## Python Versions
+## Index
+
+### Python Versions
 
 - [Python Releases by Version](https://github.com/ebranca/owasp-pysec/wiki/Python-Releases-by-Version)
 
 - [Python Releases by Year](https://github.com/ebranca/owasp-pysec/wiki/Python-Releases-by-Year)
 
-
-## Index
-
+### Python security concerns
 - [Security Concerns](https://github.com/ebranca/owasp-pysec/wiki/Security%20Concerns)
+
+
+
