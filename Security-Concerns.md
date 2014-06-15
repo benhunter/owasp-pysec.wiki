@@ -1,4 +1,3 @@
-
 #### Builtins
 
 - [Compare decimal and float](https://github.com/ebranca/owasp-pysec/wiki/Compare-decimal-and-float)
@@ -59,6 +58,7 @@
 
 - [Readline input loss](https://github.com/ebranca/owasp-pysec/wiki/Readline-input-loss)
 
+- [Readline string modification](https://github.com/ebranca/owasp-pysec/wiki/Readline-string-modification)
 
 #### module: ```subprocess```
 
