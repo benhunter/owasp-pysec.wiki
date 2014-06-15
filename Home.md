@@ -9,3 +9,7 @@ The project is designed to explore how web applications can be developed in pyth
 * Security with python: develop security hardened python suitable for high-risk and high-security environments
 
 This project source code is licensed under the Apache 2.0 license, which has no restriction except for attribution, and allows proprietary modifications and proprietary forks of this project. The project documentation is licensed under the Creative Commons license. You can use or modify PySec however you want, even include it in commercial products.
+
+## Index
+
+* [Python Issues](../Python Issues)
