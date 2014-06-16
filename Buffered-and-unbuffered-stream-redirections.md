@@ -31,12 +31,15 @@ python -c 'import sys; print >> sys.stderr, "x"' 2>&- ; echo $?
 Steps to Produce/Reproduce
 --------------------------
 
-To reproduce the problem open python in interactive mode:
+To reproduce the problem:
 
-```python
-$ python -OOBRtt <press enter>
-```
-Then copy the lines of code into the interpreter.  
+1. open a terminal or system console
+
+2. copy the lines of code into the console, one at a time
+
+3. Press enter after copying the line to execute the command
+
+4. Check the output
 
 
 Description
