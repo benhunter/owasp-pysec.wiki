@@ -33,13 +33,15 @@ Steps to Produce/Reproduce
 
 To reproduce the problem:
 
-1. open a terminal or system console
+1. Open a terminal or system console
 
-2. copy the lines of code into the console, one at a time
+2. Copy a command line into the console, one at a time.
 
 3. Press enter after copying the line to execute the command
 
 4. Check the output
+
+5. Repeat the steps for each command line to execute all the tests.
 
 
 Description
