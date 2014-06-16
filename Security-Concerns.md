@@ -71,3 +71,9 @@
 
 - [Function mmap resises without checking for valid fd](https://github.com/ebranca/owasp-pysec/wiki/Function-mmap-resises-without-checking-for-valid-fd)
 
+
+#### module: ```pprint```
+
+[Parenthesis converted by pprint](https://github.com/ebranca/owasp-pysec/wiki/Parenthesis-converted-by-pprint)
+
+
