@@ -16,6 +16,8 @@
 
 - [Overflow in len() function](https://github.com/ebranca/owasp-pysec/wiki/Overflow-in-len-function)
 
+- [Buffered and unbuffered stream redirections](https://github.com/ebranca/owasp-pysec/wiki/Buffered-and-unbuffered-stream-redirections)
+
 #### module: ```ast```
 
 - [Infinite recursion with ast module](https://github.com/ebranca/owasp-pysec/wiki/Infinite-recursion-with-ast-module)
