@@ -18,6 +18,12 @@
 
 - [Buffered and unbuffered stream redirections](https://github.com/ebranca/owasp-pysec/wiki/Buffered-and-unbuffered-stream-redirections)
 
+- [Recursion Memory errors](https://github.com/ebranca/owasp-pysec/wiki/Recursion-Memory-errors)
+
+- [Conditional code execution can generate unexpected errors](https://github.com/ebranca/owasp-pysec/wiki/Conditional-code-execution-can-generate-unexpected-errors)
+
+- [Missing checks for invalid write to closed fd](https://github.com/ebranca/owasp-pysec/wiki/Missing-checks-for-invalid-write-to-closed-fd)
+
 #### module: ```ast```
 
 - [Infinite recursion with ast module](https://github.com/ebranca/owasp-pysec/wiki/Infinite-recursion-with-ast-module)
@@ -71,11 +77,15 @@
 
 #### module: ```mmap```
 
-- [Function mmap resises without checking for valid fd](https://github.com/ebranca/owasp-pysec/wiki/Function-mmap-resises-without-checking-for-valid-fd)
+- [Function mmap resizes without checking for valid fd](https://github.com/ebranca/owasp-pysec/wiki/Function-mmap-resises-without-checking-for-valid-fd)
 
 
 #### module: ```pprint```
 
 [Parenthesis converted by pprint](https://github.com/ebranca/owasp-pysec/wiki/Parenthesis-converted-by-pprint)
 
+
+#### module: ```json```
+
+- [Unexpected parsing error in json module](https://github.com/ebranca/owasp-pysec/wiki/Unexpected-parsing-error-in-json-module)
 
