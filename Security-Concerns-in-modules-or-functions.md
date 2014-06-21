@@ -24,6 +24,10 @@
 
 - [Missing checks for invalid write to closed fd](https://github.com/ebranca/owasp-pysec/wiki/Missing-checks-for-invalid-write-to-closed-fd)
 
+- [Unsafe String interpretation if using eval() function](https://github.com/ebranca/owasp-pysec/wiki/Unsafe-String-interpretation-if-using-eval%28%29-function)
+
+- [Unicode string silently truncated](https://github.com/ebranca/owasp-pysec/wiki/Unicode-string-silently-truncated)
+
 #### module: ```ast```
 
 - [Infinite recursion with ast module](https://github.com/ebranca/owasp-pysec/wiki/Infinite-recursion-with-ast-module)
