@@ -106,7 +106,7 @@ Workaround
 -----------
 
 
-We are not aware on any **easy** solution other than trying to avoid using ```'pickle'``` in cases like the one examined.
+We are not aware on any **easy** solution other than trying to avoid using ```'cPickle'``` in cases like the one examined.
 
 
 
