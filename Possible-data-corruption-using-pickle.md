@@ -105,7 +105,7 @@ Traceback (most recent call last):
 MemoryError
 ```
 
-The fact that there is an unexpected error means that if an object is created and dumped to disk, then read again by pickle, there is a strong possibility that the data stram will be truncated without warning at a size compatible with 32bit systems ***even in 64bit systems*** leading to significant data corruption.
+The fact that there is an unexpected error means that if an object is created and dumped to disk, then read again by pickle, there is a strong possibility that the data stream will be truncated without warning at a size compatible with 32bit systems ***even in 64bit systems*** leading to significant data corruption.
 
 
 Workaround
