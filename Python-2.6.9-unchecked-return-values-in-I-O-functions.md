@@ -1,4 +1,3 @@
-
 ### List of files with possible unchecked return values in I/O functions
 
 #### Python Version: 2.6.9 
@@ -24,12 +23,10 @@ closedir(dirp);
 ioctl(slave_fd, I_PUSH, "ptem"); /* push ptem */
 ioctl(slave_fd, I_PUSH, "ldterm"); /* push ldterm */
 ioctl(slave_fd, I_PUSH, "ttcompat"); /* push ttcompat */
-dup2(oldfd, tgtfd);
 fcntl(stdio[i].handle, F_SETFD, stdio[i].flags | FD_CLOEXEC);
 fcntl(p_fd[0].wr, F_SETFD, i | FD_CLOEXEC);
 fcntl(p_fd[1].rd, F_SETFD, i | FD_CLOEXEC);
 fcntl(p_fd[2].rd, F_SETFD, i | FD_CLOEXEC);
-dup2(stdio[i].handle, i);
 fcntl(i, F_SETFD, stdio[i].flags);
 fcntl(fd, F_SETFL, flags | O_APPEND);
 fcntl(fd, F_SETFL, flags);
@@ -64,12 +61,6 @@ fseek(fp, file_offset + 26, 0);
 
 ```
 write(2, message, strlen(message));
-```
-
-##### Source file: './Python/dup2.c'
-
-```
-dup2(int fd1, int fd2)
 ```
 
 ##### Source file: './Python/import.c'
