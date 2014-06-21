@@ -8,7 +8,7 @@
 
 ### Security Concerns in ```Python``` modules
 
-- [Modules and Functions](https://github.com/ebranca/owasp-pysec/wiki/Security%20Concerns)
+- [Modules and Functions](https://github.com/ebranca/owasp-pysec/wiki/Security-Concerns-in-modules-and-functions)
 
 ### Security Concerns in ```Python``` source code  
 
