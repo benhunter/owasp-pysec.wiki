@@ -6,10 +6,13 @@
 
 - [Python Releases by Year](https://github.com/ebranca/owasp-pysec/wiki/Python-Releases-by-Year)
 
-### Python security concerns
+### Security Concerns in ```Python``` modules
 
-- [Security Concerns in python modules](https://github.com/ebranca/owasp-pysec/wiki/Security%20Concerns)
+- [Modules and Functions](https://github.com/ebranca/owasp-pysec/wiki/Security%20Concerns)
 
+### Security Concerns in ```Python``` source code  
+
+- [Source code (C files)](https://github.com/ebranca/owasp-pysec/wiki/Security-Concerns-in-Python-source-code)
 
 ## OWASP Python Security Project 
 
