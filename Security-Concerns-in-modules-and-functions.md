@@ -28,6 +28,10 @@
 
 - [Unicode string silently truncated](https://github.com/ebranca/owasp-pysec/wiki/Unicode-string-silently-truncated)
 
+- [Unsafe String interpretation if using input() function](https://github.com/ebranca/owasp-pysec/wiki/Unsafe-String-interpretation-if-using-input%28%29-function)
+
+- [Numeric overflow in builtin function xrange](https://github.com/ebranca/owasp-pysec/wiki/Numeric-overflow-in-builtin-function-xrange)
+
 #### module: ```ast```
 
 - [Infinite recursion with ast module](https://github.com/ebranca/owasp-pysec/wiki/Infinite-recursion-with-ast-module)
@@ -92,4 +96,15 @@
 #### module: ```json```
 
 - [Unexpected parsing error in json module](https://github.com/ebranca/owasp-pysec/wiki/Unexpected-parsing-error-in-json-module)
+
+#### module: ```pickle```
+
+- [Possible data corruption using pickle](https://github.com/ebranca/owasp-pysec/wiki/Possible-data-corruption-using-pickle)
+
+- [Unrestricted code execution using pickle](https://github.com/ebranca/owasp-pysec/wiki/Unrestricted-code-execution-using-pickle)
+
+#### module: ```cPickle```
+
+- [Possible data corruption using cPickle](https://github.com/ebranca/owasp-pysec/wiki/Possible-data-corruption-using-cPickle)
+
 
